@@ -1,0 +1,20 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAuth() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuth() &&
+        firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Course thumbnails, PDFs, and lesson assets
+    match /{allPaths=**} {
+      allow read: if true;
+      allow write: if isAuth();
+      allow delete: if isAdmin();
+    }
+  }
+}

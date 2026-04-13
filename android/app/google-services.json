@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486431538380",
+    "project_id": "thtwaat-academy",
+    "storage_bucket": "thtwaat-academy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486431538380:android:981b842bbd5f9fe7bed669",
+        "android_client_info": {
+          "package_name": "com.thtwaat.academy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqZR8wXqL0xf90mqhUC0C-Q47CMQGOCPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

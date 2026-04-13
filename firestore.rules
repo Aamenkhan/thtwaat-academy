@@ -1,0 +1,120 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Helper functions ────────────────────────────────────────────
+    function isAuth() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return isAuth() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    function isTeacher() {
+      return isAuth() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'teacher';
+    }
+    function isOwner(uid) {
+      return isAuth() && request.auth.uid == uid;
+    }
+
+    // ── Users ────────────────────────────────────────────────────────
+    match /users/{uid} {
+      allow read: if isAuth();
+      allow create: if isAuth() && isOwner(uid);
+      allow update: if isOwner(uid) || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Courses ──────────────────────────────────────────────────────
+    match /courses/{courseId} {
+      allow read: if true;
+      allow create: if isTeacher() || isAdmin();
+      allow update: if isTeacher() || isAdmin();
+      allow delete: if isAdmin();
+
+      match /modules/{moduleId} {
+        allow read: if true;
+        allow write: if isTeacher() || isAdmin();
+
+        match /lessons/{lessonId} {
+          allow read: if true;
+          allow write: if isTeacher() || isAdmin();
+        }
+      }
+    }
+
+    match /{path=**}/modules/{moduleId} {
+      allow read: if true;
+    }
+
+    match /{path=**}/lessons/{lessonId} {
+      allow read: if true;
+    }
+
+    // ── Enrollments ───────────────────────────────────────────────────
+    match /enrollments/{enrollmentId} {
+      allow read: if true;
+      allow create: if isAuth();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Payments ─────────────────────────────────────────────────────
+    match /payments/{paymentId} {
+      allow read: if isAuth() &&
+        (isOwner(resource.data.userId) || isAdmin());
+      allow create: if isAuth();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Quizzes ──────────────────────────────────────────────────────
+    match /quizzes/{quizId} {
+      allow read: if true;
+      allow write: if isTeacher() || isAdmin();
+    }
+
+    match /quizResults/{resultId} {
+      allow read: if true;
+      allow create: if isAuth();
+      allow update: if isAdmin();
+    }
+
+    // ── Live Classes ─────────────────────────────────────────────────
+    match /liveClasses/{classId} {
+      allow read: if true;
+      allow write: if isTeacher() || isAdmin();
+    }
+
+    // ── Certificates ─────────────────────────────────────────────────
+    match /certificates/{certId} {
+      allow read: if true;
+      allow create: if isAuth();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Coupons ──────────────────────────────────────────────────────
+    match /coupons/{couponId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ── Progress ─────────────────────────────────────────────────────
+    match /progress/{progressId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // ── Notifications ────────────────────────────────────────────────
+    match /notifications/{notifId} {
+      allow read: if true;
+      allow create: if isAuth() || isAdmin();
+      allow update: if isOwner(resource.data.userId);
+      allow delete: if isAdmin();
+    }
+  }
+}

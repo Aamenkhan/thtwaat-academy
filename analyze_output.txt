@@ -1,0 +1,87 @@
+﻿Analyzing thtwaat_academy...                                    
+
+  error - The constructor being called isn't a const constructor - lib\core\theme\app_theme.dart:109:27 - const_with_non_const
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\custom_button.dart:167:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\custom_button.dart:169:46 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\core\widgets\loading_widget.dart:158:24 - unnecessary_underscores
+   info - 'parent' is deprecated and shouldn't be used. Will be removed in 3.0.0. See https://github.com/rrousselGit/riverpod/issues/3261#issuecomment-1973514033 - lib\core\widgets\notification_badge.dart:68:9 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\core\widgets\notification_badge.dart:150:41 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\notification_badge.dart:174:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\notification_badge.dart:185:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:105:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:119:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:129:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:170:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:172:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:236:34 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\admin\screens\admin_dashboard.dart:266:35 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\admin_dashboard.dart:270:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_courses.dart:66:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_courses.dart:207:42 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\admin\screens\manage_courses.dart:210:43 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\admin\screens\manage_courses.dart:210:47 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_courses.dart:235:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_courses.dart:236:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_courses.dart:326:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_live_classes.dart:64:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_live_classes.dart:199:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_live_classes.dart:202:45 - deprecated_member_use
+   info - The parameter name 'sum' matches a visible type name - lib\features\admin\screens\manage_payments.dart:53:27 - avoid_types_as_parameter_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_payments.dart:139:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_payments.dart:177:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_students.dart:94:48 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\admin\screens\manage_students.dart:127:11 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_teachers.dart:108:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_teachers.dart:146:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\screens\manage_teachers.dart:147:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\screens\login_screen.dart:143:44 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\auth\screens\login_screen.dart:276:35 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\auth\screens\login_screen.dart:276:39 - unnecessary_underscores
+   info - Statements in an if should be enclosed in a block - lib\features\auth\screens\register_screen.dart:143:46 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\screens\register_screen.dart:198:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\screens\register_screen.dart:201:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\screens\splash_screen.dart:91:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\screens\splash_screen.dart:118:41 - deprecated_member_use
+warning - Unused import: 'package:printing/printing.dart' - lib\features\certificate\screens\certificate_screen.dart:4:8 - unused_import
+warning - Unused import: '../../../services/auth_service.dart' - lib\features\live_class\screens\live_class_list.dart:8:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\live_class\screens\live_class_list.dart:152:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\live_class\screens\live_class_list.dart:298:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\live_class\screens\live_class_list.dart:300:43 - deprecated_member_use
+warning - The value of the local variable 'userDoc' isn't used - lib\features\teacher\screens\create_course.dart:87:13 - unused_local_variable
+   info - Uses 'await' on an instance of 'User', which is not a subtype of 'Future' - lib\features\teacher\screens\create_course.dart:87:23 - await_only_futures
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\teacher\screens\create_course.dart:172:17 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\manage_lessons.dart:165:38 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\teacher\screens\manage_lessons.dart:244:19 - deprecated_member_use
+warning - Unnecessary cast - lib\features\teacher\screens\manage_lessons.dart:252:42 - unnecessary_cast
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\teacher\screens\manage_lessons.dart:287:19 - deprecated_member_use
+warning - Unnecessary cast - lib\features\teacher\screens\manage_lessons.dart:337:9 - unnecessary_cast
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\manage_lessons.dart:347:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\manage_lessons.dart:375:42 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\teacher\screens\schedule_live_class.dart:191:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\teacher\screens\schedule_live_class.dart:296:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\teacher_dashboard.dart:184:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\teacher_dashboard.dart:205:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\teacher_dashboard.dart:206:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\teacher_dashboard.dart:286:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\teacher\screens\teacher_dashboard.dart:288:45 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\main.dart:46:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:50:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:54:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:59:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:63:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:67:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:71:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:75:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:80:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:84:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:98:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:103:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:107:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:111:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:116:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:147:20 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\main.dart:158:20 - unnecessary_underscores
+warning - The value of the local variable 'font' isn't used - lib\services\certificate_service.dart:103:11 - unused_local_variable
+warning - Unused import: 'package:dio/dio.dart' - lib\services\notification_service.dart:2:8 - unused_import
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
